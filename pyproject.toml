@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "municipal-task-control"
+version = "0.1.0"
+description = "Async Django 6 backend for assigning and controlling municipal maintenance tasks."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "Django>=6.0,<7.0",
+]
+
+[project.optional-dependencies]
+asgi = [
+    "uvicorn[standard]>=0.35",
+]
+dev = []
+
+[tool.setuptools.packages.find]
+include = ["municipal_tasks*", "apps*"]
+
+[tool.django-stubs]
+django_settings_module = "municipal_tasks.settings"
+

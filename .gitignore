@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+*.py[cod]
+__pycache__/
+.venv/
+venv/
+env/
+*.egg-info/
+db.sqlite3
+media/
+staticfiles/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
